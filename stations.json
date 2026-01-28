@@ -1,0 +1,310 @@
+{
+  "province": "المنيا - القائمة الكاملة والشاملة المحدثة",
+  "last_updated": "2026-01-26",
+  "official_prices": {
+    "gasoline_80": "17.75 EGP",
+    "gasoline_92": "19.25 EGP",
+    "gasoline_95": "21.00 EGP",
+    "diesel": "17.50 EGP",
+    "cng_gas": "10.00 EGP/m3"
+  },
+  "gas_stations": [
+    {
+      "name": "محطة وطنية - بوابة المنيا (الصحراوي الشرقي)",
+      "location": "طريق الجيش، المنيا",
+      "brand": "Wataniya",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.8,
+      "lat": 28.12,
+      "lng": 30.76,
+      "google_maps_url": "https://www.google.com/maps/search/Wataniya+Gas+Station+Minya+Eastern+Desert+Road"
+    },
+    {
+      "name": "محطة شيل أوت (Chillout) - الصحراوي الغربي",
+      "location": "محور سمالوط، الصحراوي الغربي",
+      "brand": "Chillout",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.7,
+      "lat": 28.11,
+      "lng": 30.74,
+      "google_maps_url": "https://www.google.com/maps/search/Chillout+Gas+Station+Minya+Western+Desert+Road"
+    },
+    {
+      "name": "محطة مصر للبترول - كورنيش المنيا",
+      "location": "الكورنيش، مدينة المنيا",
+      "brand": "Misr Petroleum",
+      "available_fuels": ["80", "92", "95", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.3,
+      "lat": 28.1099,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Misr+Petroleum+Corniche+Minya"
+    },
+    {
+      "name": "محطة وطنية - جامعة المنيا",
+      "location": "حي الأخصاص، أمام الجامعة",
+      "brand": "Wataniya",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.6,
+      "lat": 28.1149,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Wataniya+Minya+University"
+    },
+    {
+      "name": "محطة موبيل - حي شلبي",
+      "location": "حي شلبي، مدينة المنيا",
+      "brand": "Mobil",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.2,
+      "lat": 28.1099,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Mobil+Station+Shalaby+Minya"
+    },
+    {
+      "name": "محطة موبيل - كوبري النيل",
+      "location": "شرق النيل، مدينة المنيا",
+      "brand": "Mobil",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.4,
+      "lat": 28.1099,
+      "lng": 30.7603,
+      "google_maps_url": "نظامي"
+    },
+    {
+      "name": "محطة طاقة (TAQA) - المنيا الجديدة",
+      "location": "مدخل مدينة المنيا الجديدة",
+      "brand": "TAQA",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.4,
+      "lat": 28.1099,
+      "lng": 30.7553,
+      "google_maps_url": "https://www.google.com/maps/search/TAQA+Gas+Station+New+Minya"
+    },
+    {
+      "name": "محطة طاقة (TAQA) - سمالوط",
+      "location": "طريق سمالوط - مطاي",
+      "brand": "TAQA",
+      "available_fuels": ["92", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.3,
+      "lat": 28.1299,
+      "lng": 30.7303,
+      "google_maps_url": "نظامي"
+    },
+    {
+      "name": "محطة تعاون - ميدان بالاس",
+      "location": "وسط البلد، المنيا",
+      "brand": "Coop",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.1,
+      "lat": 28.1099,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Coop+Station+Palace+Square+Minya"
+    },
+    {
+      "name": "محطة توتال إنيرجيز - طريق مصر أسوان الزراعي",
+      "location": "جنوب مدينة المنيا",
+      "brand": "TotalEnergies",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.5,
+      "lat": 28.0999,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/TotalEnergies+Minya+Agricultural+Road"
+    },
+    {
+      "name": "محطة غازتك (Gastec) - الغاز الطبيعي",
+      "location": "وسط مدينة المنيا",
+      "brand": "Gastec",
+      "available_fuels": ["سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.0,
+      "lat": 28.1099,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Gastec+Station+Minya"
+    },
+    {
+      "name": "محطة كارجاس (Cargas) - حي شلبي",
+      "location": "شمال مدينة المنيا",
+      "brand": "Cargas",
+      "available_fuels": ["سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.0,
+      "lat": 28.1199,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Cargas+Station+Minya"
+    },
+    {
+      "name": "محطة شل (Shell) - كوبري النيل",
+      "location": "شرق النيل، مدينة المنيا",
+      "brand": "Shell",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.1,
+      "lat": 28.1099,
+      "lng": 30.7603,
+      "google_maps_url": "https://www.google.com/maps/search/Shell+Station+Nile+Bridge+Minya"
+    },
+    {
+      "name": "محطة إمارات مصر - طريق الجيش",
+      "location": "كيلو 120، الصحراوي الشرقي",
+      "brand": "Emarat Misr",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.5,
+      "lat": 28.1299,
+      "lng": 30.7703,
+      "google_maps_url": "https://www.google.com/maps/search/Emarat+Misr+Station+Minya+Road"
+    },
+    {
+      "name": "محطة النيل للبترول - العدوة",
+      "location": "مركز العدوة، شمال المنيا",
+      "brand": "Nile Petroleum",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.4,
+      "lat": 28.1399,
+      "lng": 30.7403,
+      "google_maps_url": "https://www.google.com/maps/search/Nile+Petroleum+El+Adwa+Minya"
+    },
+    {
+      "name": "محطة مصر للبترول - ملوى",
+      "location": "مركز ملوى، جنوب المنيا",
+      "brand": "Misr Petroleum",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 3.8,
+      "lat": 28.0899,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Misr+Petroleum+Mallawi+Minya"
+    },
+    {
+      "name": "محطة ماستر جاس - ماقوسة",
+      "location": "قرية ماقوسة، جنوب المنيا",
+      "brand": "Master Gas",
+      "available_fuels": ["سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.1,
+      "lat": 28.0949,
+      "lng": 30.7553,
+      "google_maps_url": "https://www.google.com/maps/search/Master+Gas+Maqousa+Minya"
+    },
+    {
+      "name": "محطة التعاون للبترول - مغاغة",
+      "location": "مركز مغاغة، السكة الحديد",
+      "brand": "Coop",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 3.7,
+      "lat": 28.1199,
+      "lng": 30.7303,
+      "google_maps_url": "https://www.google.com/maps/search/Coop+Station+Maghagha+Minya"
+    },
+    {
+      "name": "محطة النيل للبترول - سمالوط",
+      "location": "مركز سمالوط، الطريق الزراعي",
+      "brand": "Nile Petroleum",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 3.9,
+      "lat": 28.1299,
+      "lng": 30.7303,
+      "google_maps_url": "https://www.google.com/maps/search/Nile+Petroleum+Samalout"
+    },
+    {
+      "name": "محطة مصر للبترول - بني مزار",
+      "location": "مركز بني مزار، وسط المدينة",
+      "brand": "Misr Petroleum",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 3.8,
+      "lat": 28.1149,
+      "lng": 30.7503,
+      "google_maps_url": "https://www.google.com/maps/search/Misr+Petroleum+Beni+Mazar"
+    },
+    {
+      "name": "محطة وطنية - المنيا الجديدة 2",
+      "location": "المنطقة الصناعية، المنيا الجديدة",
+      "brand": "Wataniya",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.5,
+      "lat": 28.1099,
+      "lng": 30.7603,
+      "google_maps_url": "https://www.google.com/maps/search/Wataniya+Industrial+Zone+New+Minya"
+    },
+    {
+      "name": "محطة مصر للبترول - ريست المنيا",
+      "location": "الطريق الصحراوي الشرقي",
+      "brand": "Misr Petroleum",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.1,
+      "lat": 28.1199,
+      "lng": 30.7603,
+      "google_maps_url": "https://www.google.com/maps/search/Misr+Petroleum+Rest+Minya+Desert+Road"
+    },
+    {
+      "name": "محطة مصر للبترول - ديرمواس",
+      "location": "مركز ديرمواس، المنيا",
+      "brand": "Misr Petroleum",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 3.9,
+      "lat": 28.1149,
+      "lng": 30.7403,
+      "google_maps_url": "نظامي"
+    },
+    {
+      "name": "محطة التعاون - أبو قرقاص",
+      "location": "مدخل مدينة أبو قرقاص",
+      "brand": "Coop",
+      "available_fuels": ["80", "92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.0,
+      "lat": 28.1299,
+      "lng": 30.7603,
+      "google_maps_url": "نظامي"
+    },
+    {
+      "name": "محطة وطنية - المنيا الغربي",
+      "location": "طريق المنيا - تونة الجبل",
+      "brand": "Wataniya",
+      "available_fuels": ["92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.4,
+      "lat": 28.1099,
+      "lng": 30.7403,
+      "google_maps_url": "نظامي"
+    },
+    {
+      "name": "محطة شيل أوت (Chillout) - دير جبل الطير",
+      "location": "طريق الجيش (الشرقي)",
+      "brand": "Chillout",
+      "available_fuels": ["92", "95", "سولار"],
+      "has_gas_cng": "غاز",
+      "rating": 4.7,
+      "lat": 28.1299,
+      "lng": 30.7703,
+      "google_maps_url": "نظامي"
+    },
+    {
+      "name": "محطة النيل - المنيا الجديدة",
+      "location": "حي النوادي، المنيا الجديدة",
+      "brand": "Nile Petroleum",
+      "available_fuels": ["92", "سولار"],
+      "has_gas_cng": "لا يوجد",
+      "rating": 4.2,
+      "lat": 28.1199,
+      "lng": 30.7553,
+      "google_maps_url": "نظامي"
+    }
+  ]
+}

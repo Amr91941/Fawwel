@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>فوّل</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body class="bg-light">
+
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-primary" href="index.html">
+                    <i class="fas fa-gas-pump me-2"></i> فوّل
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="order.html">اطلب</a></li>
+                        <li class="nav-item">
+                            <button class="btn btn-outline-primary ms-lg-3" data-bs-toggle="modal" data-bs-target="#loginModal">دخول الأدمن</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-lg p-4 rounded-4">
+
+                        <div class="text-center mb-4">
+                            <i class="fas fa-envelope-open-text fa-3x text-primary mb-3"></i>
+                            <h2 class="fw-bold">اطلب</h2>
+                        </div>
+                        <br>
+
+                        <form id="contactForm" class="needs-validation" novalidate>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">الاسم</label>
+                                <input type="text" id="contactName" class="form-control" placeholder="ادخل اسمك" required minlength="3">
+                                <div class="invalid-feedback">يرجى إدخال اسم صحيح (3 أحرف على الأقل).</div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">البريد الإلكتروني</label>
+                                <input type="email" id="contactEmail" class="form-control" placeholder="example@mail.com" required>
+                                <div class="invalid-feedback">يرجى إدخال بريد إلكتروني صحيح.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">رقم التليفون</label>
+                                <input type="number" id="contactPhone" class="form-control" placeholder="01xxxxxxxxx" required>
+                                <div class="invalid-feedback">يرجى إدخال رقم التليفون صحيح.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">عايز تفوّل ولا عطلان</label>
+                                <select id="fuelFilter" class="form-select">
+                                    <option value="none" id="none">اختر</option>
+                                    <option value="fuel" id="fuel">تفويلة</option>
+                                    <option value="spare" id="spare">عطلان</option>
+                                </select>
+                            </div>
+                            <br>
+                            <div class="mb-3" id="fuelDiv" style="display: none;">
+                                <label class="form-label fw-bold">اختار الوقود</label>
+                                <select class="form-select" id="productSelect" required>
+                                    <option value="">كل الأنواع</option>
+                                    <option value="80" id="80" data-price="17.75">بنزين 80</option>
+                                    <option value="92" id="92" data-price="19.75">بنزين 92</option>
+                                    <option value="95" id="95" data-price="21">بنزين 95</option>
+                                    <option value="solar" id="solar" data-price="17.5">سولار</option>
+                                    <option value="gas" id="gas" data-price="10">غاز طبيعي</option>
+                                </select>
+                                <input type="number" id="fuelAmount" class="form-control mt-2" placeholder="الكمية باللتر" required min="10" value="10">
+                                <br>
+                                <div class="price">
+                                    سعر الوحدة : <span id="unitPrice">0 ج.م</span>
+                                </div>
+                                <div class="total">
+                                    السعر الكلي : <span id="totalPrice">0 ج.م</span>
+                                </div>
+                            </div>
+                            <div class="mb-3" id="spareDiv" style="display: none;">
+                                <label class="form-label fw-bold">اكتب الطلب اللي انت عايزه</label>
+                                <input type="textarea" id="contactPart" class="form-control" rows="2" placeholder="اكتب اسم القطعة التي تريدها..." required>
+                            </div>
+                            <br>
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100 shadow">إرسال الطلب</button>
+                            
+                            <a href="index.html" class="btn btn-outline-secondary btn-lg w-100 mt-3 shadow">الرجوع للرئيسية</a>
+                            <br>
+                            <div id="successMsg" class="alert alert-success d-none shadow-sm">تم إرسال رسالتك بنجاح! سنقوم بمراجعة الطلب.</div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+        <script src="order_script.js"></script>
+
+    </body>
+
+</html>
